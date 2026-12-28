@@ -1,0 +1,23 @@
+{
+  "updatedAt": "2026-12-28T23:12:18.588Z",
+  "subsites": {
+    "main": {
+      "slug": "main",
+      "kind": "main",
+      "branch": "main",
+      "pr": null,
+      "sha": "a0a6af369f8115d167c3e85a00e7daf0d51885c2",
+      "ciRunUrl": "https://github.com/percebus/hello-spec-kit/actions/runs/41738107736",
+      "publishedAt": "2026-11-03T23:24:28.524Z"
+    },
+    "dependabot-npm-and-yarn-devdependencies-b86f0c73c3": {
+      "slug": "dependabot-npm-and-yarn-devdependencies-b86f0c73c3",
+      "kind": "branch",
+      "branch": "dependabot/npm_and_yarn/devdependencies-b86f0c73c3",
+      "pr": 178,
+      "sha": "20558edfa7c599fbfe213de712c074d5530711a9",
+      "ciRunUrl": "https://github.com/percebus/hello-spec-kit/actions/runs/52405300006",
+      "publishedAt": "2026-12-28T23:12:18.577Z"
+    }
+  }
+}
